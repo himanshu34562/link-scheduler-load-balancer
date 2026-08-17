@@ -6,3 +6,4 @@ manual_build/
 __pycache__/
 .DS_Store
 *.pyc
+*Zone.Identifier*
