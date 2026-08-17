@@ -1,0 +1,5 @@
+req_id,op,filename,size_units,arrival_ms,start_ms,finish_ms,wait_ms,response_ms,policy,workers,quantum_ms,p_units,error
+340,PUT,big.txt,500,1745063,1745064,1745072,1,9,rr,4,5,4,0
+343,PUT,big.txt,500,1745067,1745067,1745076,0,9,rr,4,5,4,0
+341,PUT,big.txt,500,1745066,1745066,1745080,0,14,rr,4,5,4,0
+342,PUT,big.txt,500,1745066,1745066,1745081,0,15,rr,4,5,4,0

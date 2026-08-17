@@ -1,0 +1,5 @@
+run,count,mean_wait,median_wait,mean_resp,median_resp,throughput
+workers1_polrr_p4_ct16,16,10.625,12.5,20.75,19.0,355.55555555555554
+workers2_polrr_p4_ct16,16,6.3125,7.0,13.1875,12.5,380.9523809523809
+workers4_polrr_p4_ct16,16,6.9375,8.5,14.3125,12.5,400.0
+workers8_polrr_p4_ct16,16,7.1875,8.0,13.75,12.5,390.2439024390244
